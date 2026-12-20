@@ -58,85 +58,59 @@ I'm a developer interested in building useful software, security-focused tools, 
 ## `toolbox` — Engineering stack
 
 <p align="center">
-  <em>A clear overview of the technologies and engineering disciplines in my <a href="https://alialaoui.is-a.dev/">engineering portfolio</a>.</em>
+  <em>Full-stack engineering · Infrastructure · Application security · AI automation</em><br />
+  <sub>A compact 2 × 2 overview. Every skill stays visible — no hidden sections.</sub>
 </p>
-<p align="center"><sub>Logo rows are kept to one line per category; the complete skill list remains visible below each row.</sub></p>
 
-### 01 · Architecture & engineering
-
-<em>Designing the boundaries between interfaces, services, and data.</em>
-
-Frontend and backend architecture · Event-driven systems · Algorithms and data structures · Real-time applications · Performance optimization
-
----
-
-### 02 · Frontend & desktop
-
-<em>Browser extensions, desktop applications, and responsive interfaces.</em>
-
-<p align="center"><img src="https://skillicons.dev/icons?i=react,nextjs,redux,ts,js,html,css,tailwind,bootstrap,sass,tauri&perline=11&theme=dark" height="48" alt="React, Next.js, Redux, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap, Sass and Tauri logos" /></p>
-
-React · Next.js · Redux · TypeScript · JavaScript · HTML5 · CSS3 · Tailwind CSS · Bootstrap · Sass · Tauri · Chrome Manifest V3 · Firefox extension APIs
-
----
-
-### 03 · Backend & APIs
-
-<em>Authenticated services and reliable communication between connected clients.</em>
-
-<p align="center"><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,py,cs,dotnet&perline=7&theme=dark" height="48" alt="Node.js, Express, FastAPI, Flask, Python, C sharp and .NET logos" /></p>
-
-Node.js · Express · Fastify · Python · FastAPI · Flask · C# · .NET Web APIs · REST · JSON · WebSockets · Server-Sent Events
-
----
-
-### 04 · Databases & analytics
-
-<em>Data modeling, query performance, and traceable business records.</em>
-
-<p align="center"><img src="https://skillicons.dev/icons?i=postgres,sqlite,mongodb,redis&perline=4&theme=dark" height="48" alt="PostgreSQL, SQLite, MongoDB and Redis logos" /></p>
-
-SQL · Relational modeling · Indexing · Database optimization · Data analysis · PostgreSQL · Cloudflare D1 · SQLite · MariaDB · MongoDB · Redis
-
----
-
-### 05 · Infrastructure & security
-
-<em>Deploying, operating, and hardening the systems applications depend on.</em>
-
-<p align="center"><img src="https://skillicons.dev/icons?i=linux,windows,docker,nginx,cloudflare&perline=5&theme=dark" height="48" alt="Linux, Windows, Docker, Nginx and Cloudflare logos" /></p>
-
-Linux · Windows Server · ARM64 · x86-64 · Docker · Nginx · WireGuard · Cloudflare · DNS · Pterodactyl · Backups · MFA · Server hardening · Network security · Firewall rules · Rate limiting · Reverse engineering · Static binary analysis (IDA)
-
----
-
-### 06 · AI & automation
-
-<em>Connecting models to tools and validating multi-step workflows.</em>
-
-<p align="center"><img src="https://skillicons.dev/icons?i=ai&perline=1&theme=dark" height="48" alt="Artificial intelligence icon" /></p>
-
-LLM integration · Context and prompt engineering · AI agents · Tool calling · Speech transcription · Speech synthesis · Real-time audio and video · NVIDIA-hosted inference
-
----
-
-### 07 · Testing & delivery
-
-<em>Verifying interfaces and services, automating releases, and investigating regressions.</em>
-
-<p align="center"><img src="https://skillicons.dev/icons?i=git,githubactions&perline=2&theme=dark" height="48" alt="Git and GitHub Actions logos" /></p>
-
-Unit testing · Integration testing · End-to-end testing · pytest · Mocha · Chai.js · Playwright · Git · GitHub Actions · CI/CD
-
----
-
-### 08 · Languages & scripting
-
-<em>Compiled languages for systems work, plus scripting for repeatable operations.</em>
-
-<p align="center"><img src="https://skillicons.dev/icons?i=c,cpp,rust,cs,py,js,ts,bash,powershell&perline=9&theme=dark" height="48" alt="C, C++, Rust, C sharp, Python, JavaScript, TypeScript, Bash and PowerShell logos" /></p>
-
-C · C++ · Rust · C# · Python · JavaScript · TypeScript · Bash · Zsh · PowerShell · Windows CMD · Claude Code
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>01 · Application engineering</h3>
+      <p><img src="https://skillicons.dev/icons?i=react,nextjs,ts,nodejs,py,tauri&perline=6&theme=dark" height="38" alt="React, Next.js, TypeScript, Node.js, Python and Tauri" /></p>
+      <p><strong>Architecture &amp; engineering</strong><br />
+        Frontend and backend architecture · Event-driven systems · Algorithms and data structures · Real-time applications · Performance optimization
+      </p>
+      <p><strong>Frontend &amp; desktop</strong><br />
+        React · Next.js · Redux · TypeScript · JavaScript · HTML5 · CSS3 · Tailwind CSS · Bootstrap · Sass · Tauri · Chrome Manifest V3 · Firefox extension APIs
+      </p>
+      <p><strong>Backend &amp; APIs</strong><br />
+        Node.js · Express · Fastify · Python · FastAPI · Flask · C# and .NET Web APIs · REST · JSON · WebSockets · Server-Sent Events
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>02 · Data &amp; infrastructure</h3>
+      <p><img src="https://skillicons.dev/icons?i=postgres,sqlite,mongodb,redis,linux,windows,docker,nginx&perline=8&theme=dark" height="38" alt="PostgreSQL, SQLite, MongoDB, Redis, Linux, Windows, Docker and Nginx" /></p>
+      <p><strong>Databases &amp; analytics</strong><br />
+        SQL · Relational modeling · Indexing · Database optimization · Data analysis · PostgreSQL · Cloudflare D1 · SQLite · MariaDB · MongoDB · Redis
+      </p>
+      <p><strong>Infrastructure &amp; security · Platform operations</strong><br />
+        Linux · Windows Server · ARM64 and x86-64 · Docker · Nginx · DNS · Pterodactyl · Backups
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>03 · Security &amp; intelligent automation</h3>
+      <p><img src="https://skillicons.dev/icons?i=ai,cloudflare&perline=2&theme=dark" height="38" alt="AI and Cloudflare" /></p>
+      <p><strong>Infrastructure &amp; security · Security analysis</strong><br />
+        WireGuard · Cloudflare · MFA · Server hardening · Network security · Firewall rules and rate limiting · Reverse engineering · Static binary analysis (IDA)
+      </p>
+      <p><strong>AI &amp; automation</strong><br />
+        LLM integration · Context and prompt engineering · AI agents · Tool calling · Speech transcription and synthesis · Real-time audio and video · NVIDIA-hosted inference
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>04 · Languages &amp; quality</h3>
+      <p><img src="https://skillicons.dev/icons?i=c,cpp,rust,cs,py,js,ts,bash,git,githubactions&perline=10&theme=dark" height="38" alt="C, C++, Rust, C sharp, Python, JavaScript, TypeScript, Bash, Git and GitHub Actions" /></p>
+      <p><strong>Languages &amp; scripting</strong><br />
+        C · C++ · Rust · C# · Python · JavaScript · TypeScript · Bash · Zsh · PowerShell · Windows CMD · Claude Code
+      </p>
+      <p><strong>Testing &amp; delivery</strong><br />
+        Unit, integration and end-to-end tests · pytest · Mocha · Chai.js · Playwright · Git · GitHub Actions · CI/CD
+      </p>
+    </td>
+  </tr>
+</table>
 
 ## `telemetry` — GitHub analytics
 
