@@ -57,16 +57,18 @@ I'm a developer interested in building useful software, security-focused tools, 
 
 ## `toolbox` — Engineering stack
 
-<p align="center">
-  <em>Application engineering · Data systems · Infrastructure &amp; security · AI automation</em>
-</p>
-
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>01 · Application engineering</h3>
       <p align="center">
-        <img src="https://skillicons.dev/icons?i=react,nextjs,redux,ts,js,html,css,tailwind,bootstrap,sass,tauri,nodejs,express,fastapi,flask,py,dotnet,cs&amp;perline=9&amp;theme=dark" height="76" alt="Two rows of logos: React, Next.js, Redux, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap, Sass, Tauri, Node.js, Express, FastAPI, Flask, Python, .NET and C sharp" />
+        <img src="https://skillicons.dev/icons?i=react,nextjs,redux,ts,js,html,css,tailwind,bootstrap&amp;perline=9&amp;theme=dark" height="36" alt="React, Next.js, Redux, TypeScript, JavaScript, HTML, CSS, Tailwind CSS and Bootstrap" />
+      </p>
+      <p align="center">
+        <img src="https://skillicons.dev/icons?i=sass,tauri,nodejs,express,fastapi,flask,py,dotnet,cs&amp;perline=9&amp;theme=dark" height="36" alt="Sass, Tauri, Node.js, Express, FastAPI, Flask, Python, .NET and C sharp" />
+        <img src="https://cdn.simpleicons.org/fastify/00AEEF" height="28" alt="Fastify" />
+        <img src="https://cdn.simpleicons.org/googlechrome/4285F4" height="28" alt="Google Chrome" />
+        <img src="https://cdn.simpleicons.org/firefoxbrowser/FF7139" height="28" alt="Firefox Browser" />
       </p>
       <p><strong>Architecture &amp; engineering</strong><br />
         Frontend and backend architecture · Event-driven systems · Algorithms and data structures · Real-time applications · Performance optimization
@@ -81,7 +83,9 @@ I'm a developer interested in building useful software, security-focused tools, 
     <td width="50%" valign="top">
       <h3>02 · Data &amp; infrastructure</h3>
       <p align="center">
-        <img src="https://skillicons.dev/icons?i=postgres,sqlite,mongodb,redis,windows,nginx&amp;perline=3&amp;theme=dark" height="76" alt="Two rows of logos: PostgreSQL, SQLite, MongoDB, Redis, Windows and Nginx" />
+        <img src="https://skillicons.dev/icons?i=postgres,sqlite,mongodb,redis,cloudflare,windows,linux,docker,nginx&amp;perline=9&amp;theme=dark" height="36" alt="PostgreSQL, SQLite, MongoDB, Redis, Cloudflare, Windows, Linux, Docker and Nginx" />
+        <img src="https://cdn.simpleicons.org/mariadb/4DB6AC" height="28" alt="MariaDB" />
+        <img src="https://cdn.simpleicons.org/pterodactyl/4D8FD6" height="28" alt="Pterodactyl" />
       </p>
       <p><strong>Databases &amp; analytics</strong><br />
         SQL · Relational modeling · Indexing · Database optimization · Data analysis · PostgreSQL · Cloudflare D1 · SQLite · MariaDB · MongoDB · Redis
@@ -95,7 +99,9 @@ I'm a developer interested in building useful software, security-focused tools, 
     <td width="50%" valign="top">
       <h3>03 · Security &amp; AI automation</h3>
       <p align="center">
-        <img src="https://skillicons.dev/icons?i=ai,cloudflare,linux,docker&amp;perline=2&amp;theme=dark" height="76" alt="Two rows of logos: AI, Cloudflare, Linux and Docker" />
+        <img src="https://skillicons.dev/icons?i=ai&amp;perline=1&amp;theme=dark" height="36" alt="Artificial intelligence" />
+        <img src="https://cdn.simpleicons.org/wireguard/C75B5B" height="28" alt="WireGuard" />
+        <img src="https://cdn.simpleicons.org/nvidia/76B900" height="28" alt="NVIDIA" />
       </p>
       <p><strong>Infrastructure &amp; application security</strong><br />
         WireGuard · MFA · Server hardening · Network security · Firewall rules and rate limiting · Reverse engineering · Static binary analysis (IDA)
@@ -107,7 +113,15 @@ I'm a developer interested in building useful software, security-focused tools, 
     <td width="50%" valign="top">
       <h3>04 · Languages &amp; quality</h3>
       <p align="center">
-        <img src="https://skillicons.dev/icons?i=c,cpp,rust,cs,py,js,ts,bash,powershell,git,githubactions&amp;perline=6&amp;theme=dark" height="76" alt="Two rows of logos: C, C++, Rust, C sharp, Python, JavaScript, TypeScript, Bash, PowerShell, Git and GitHub Actions" />
+        <img src="https://skillicons.dev/icons?i=c,cpp,rust,cs,py,js,ts,bash&amp;perline=8&amp;theme=dark" height="36" alt="C, C plus plus, Rust, C sharp, Python, JavaScript, TypeScript and Bash" />
+      </p>
+      <p align="center">
+        <img src="https://skillicons.dev/icons?i=powershell,git,githubactions&amp;perline=3&amp;theme=dark" height="36" alt="PowerShell, Git and GitHub Actions" />
+        <img src="https://cdn.simpleicons.org/pytest/0A9EDC" height="28" alt="pytest" />
+        <img src="https://cdn.simpleicons.org/mocha/8D6748" height="28" alt="Mocha" />
+        <img src="https://cdn.simpleicons.org/chai/A30701" height="28" alt="Chai.js" />
+        <img src="https://cdn.simpleicons.org/playwright/2EAD33" height="28" alt="Playwright" />
+        <img src="https://cdn.simpleicons.org/claudecode/D97757" height="28" alt="Claude Code" />
       </p>
       <p><strong>Languages &amp; scripting</strong><br />
         C · C++ · Rust · C# · Python · JavaScript · TypeScript · Bash · Zsh · PowerShell · Windows CMD · Claude Code
