@@ -55,21 +55,54 @@ I'm a developer interested in building useful software, security-focused tools, 
 
 > **Project link:** [Browse my GitHub repositories](https://github.com/alidexter001?tab=repositories) and look for **TriageKit**. Replace this link with the direct TriageKit repository URL once its canonical location is confirmed.
 
-## `toolbox` — Technologies & areas of work
-
-These are technologies and domains reflected in my development work and current project context—not a proficiency ranking.
+## `toolbox` — Engineering stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,nodejs,sqlite,git,githubactions&theme=dark" alt="Python, JavaScript, Node.js, SQLite, Git, and GitHub Actions" />
+  <em>Technologies and engineering disciplines documented in my <a href="https://alialaoui.is-a.dev/">engineering portfolio</a> — not a proficiency ranking.</em>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/STATIC%20ANALYSIS-20232a?style=flat-square&logo=semgrep&logoColor=white" alt="Static analysis" />
-  <img src="https://img.shields.io/badge/TAINT%20ANALYSIS-20232a?style=flat-square&logo=dependabot&logoColor=white" alt="Taint analysis" />
-  <img src="https://img.shields.io/badge/DEPENDENCY%20INTELLIGENCE-20232a?style=flat-square&logo=opensourceinitiative&logoColor=white" alt="Dependency intelligence" />
-  <img src="https://img.shields.io/badge/SECURITY%20AUTOMATION-20232a?style=flat-square&logo=githubactions&logoColor=white" alt="Security automation" />
-  <img src="https://img.shields.io/badge/WEB%20ASSESSMENT-20232a?style=flat-square&logo=owasp&logoColor=white" alt="Authorized web assessment" />
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Architecture & engineering</h3>
+      <p>Frontend and backend architecture · Event-driven systems · Algorithms and data structures · Real-time applications · Performance optimization</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Frontend & desktop</h3>
+      <p><code>React</code> <code>Next.js</code> <code>Redux</code> <code>TypeScript</code> <code>JavaScript</code> <code>HTML5</code> <code>CSS3</code> <code>Tailwind CSS</code> <code>Bootstrap</code> <code>Sass</code> <code>Tauri</code> <code>Chrome Manifest V3</code> <code>Firefox extension APIs</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Backend & APIs</h3>
+      <p><code>Node.js</code> <code>Express</code> <code>Fastify</code> <code>Python</code> <code>FastAPI</code> <code>Flask</code> <code>C#</code> <code>.NET Web APIs</code> <code>REST</code> <code>JSON</code> <code>WebSockets</code> <code>Server-Sent Events</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Databases & analytics</h3>
+      <p><code>SQL</code> <code>Relational modeling</code> <code>Indexing</code> <code>Database optimization</code> <code>Data analysis</code> <code>PostgreSQL</code> <code>Cloudflare D1</code> <code>SQLite</code> <code>MariaDB</code> <code>MongoDB</code> <code>Redis</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Infrastructure & security</h3>
+      <p><code>Linux</code> <code>Windows Server</code> <code>ARM64</code> <code>x86-64</code> <code>Docker</code> <code>Nginx</code> <code>WireGuard</code> <code>Cloudflare</code> <code>DNS</code> <code>Pterodactyl</code> <code>Backups</code> <code>MFA</code> <code>Server hardening</code> <code>Network security</code> <code>Firewall rules</code> <code>Rate limiting</code> <code>Reverse engineering</code> <code>Static binary analysis (IDA)</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>AI & automation</h3>
+      <p><code>LLM integration</code> <code>Context & prompt engineering</code> <code>AI agents</code> <code>Tool calling</code> <code>Speech transcription</code> <code>Speech synthesis</code> <code>Real-time audio & video</code> <code>NVIDIA-hosted inference</code> <code>Claude Code</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Testing & delivery</h3>
+      <p><code>Unit testing</code> <code>Integration testing</code> <code>End-to-end testing</code> <code>pytest</code> <code>Mocha</code> <code>Chai.js</code> <code>Playwright</code> <code>Git</code> <code>GitHub Actions</code> <code>CI/CD</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Languages & scripting</h3>
+      <p><code>C</code> <code>C++</code> <code>Rust</code> <code>C#</code> <code>Python</code> <code>JavaScript</code> <code>TypeScript</code> <code>Bash</code> <code>Zsh</code> <code>PowerShell</code> <code>Windows CMD</code></p>
+    </td>
+  </tr>
+</table>
 
 ## `telemetry` — GitHub analytics
 
