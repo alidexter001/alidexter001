@@ -121,8 +121,8 @@ I'm a developer interested in building useful software, security-focused tools, 
         <img src="https://cdn.simpleicons.org/mocha/8D6748" height="28" alt="Mocha" />
         <img src="https://cdn.simpleicons.org/chai/A30701" height="28" alt="Chai.js" />
         <img src="https://playwright.dev/img/playwright-logo.svg" height="28" alt="Playwright" />
-        <img src="https://devicons.io/devicons/icons/codex-icon.svg" height="28" alt="OpenAI Codex" />
         <img src="https://cdn.simpleicons.org/claudecode/D97757" height="28" alt="Claude Code" />
+        <img src="https://devicons.io/devicons/icons/codex-icon.svg" height="28" alt="OpenAI Codex" />
       </p>
       <p><strong>Languages &amp; scripting</strong><br />
         C · C++ · Rust · C# · Python · JavaScript · TypeScript · Bash · Zsh · PowerShell · Windows CMD · Claude Code · Codex
