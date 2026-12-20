@@ -58,59 +58,85 @@ I'm a developer interested in building useful software, security-focused tools, 
 ## `toolbox` — Engineering stack
 
 <p align="center">
-  <em>Technologies and engineering disciplines documented in my <a href="https://alialaoui.is-a.dev/">engineering portfolio</a> — not a proficiency ranking.</em>
+  <em>A clear overview of the technologies and engineering disciplines in my <a href="https://alialaoui.is-a.dev/">engineering portfolio</a>.</em>
 </p>
-<p align="center"><sub>Brand icons are provided by <a href="https://skillicons.dev/">Skill Icons</a>; specialist tools and engineering practices remain listed as text.</sub></p>
+<p align="center"><sub>Logo rows are kept to one line per category; the complete skill list remains visible below each row.</sub></p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Architecture & engineering</h3>
-      <p>Frontend and backend architecture · Event-driven systems · Algorithms and data structures · Real-time applications · Performance optimization</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Frontend & desktop</h3>
-      <p align="center"><img src="https://skillicons.dev/icons?i=react,nextjs,redux,ts,js,html,css,tailwind,bootstrap,sass,tauri&perline=6&theme=dark" alt="React, Next.js, Redux, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap, Sass and Tauri logos" /></p>
-      <p><code>React</code> <code>Next.js</code> <code>Redux</code> <code>TypeScript</code> <code>JavaScript</code> <code>HTML5</code> <code>CSS3</code> <code>Tailwind CSS</code> <code>Bootstrap</code> <code>Sass</code> <code>Tauri</code> <code>Chrome Manifest V3</code> <code>Firefox extension APIs</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Backend & APIs</h3>
-      <p align="center"><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,py,cs,dotnet&perline=6&theme=dark" alt="Node.js, Express, FastAPI, Flask, Python, C sharp and .NET logos" /></p>
-      <p><code>Node.js</code> <code>Express</code> <code>Fastify</code> <code>Python</code> <code>FastAPI</code> <code>Flask</code> <code>C#</code> <code>.NET Web APIs</code> <code>REST</code> <code>JSON</code> <code>WebSockets</code> <code>Server-Sent Events</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Databases & analytics</h3>
-      <p align="center"><img src="https://skillicons.dev/icons?i=postgres,sqlite,mongodb,redis&perline=6&theme=dark" alt="PostgreSQL, SQLite, MongoDB and Redis logos" /></p>
-      <p><code>SQL</code> <code>Relational modeling</code> <code>Indexing</code> <code>Database optimization</code> <code>Data analysis</code> <code>PostgreSQL</code> <code>Cloudflare D1</code> <code>SQLite</code> <code>MariaDB</code> <code>MongoDB</code> <code>Redis</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Infrastructure & security</h3>
-      <p align="center"><img src="https://skillicons.dev/icons?i=linux,windows,docker,nginx,cloudflare,bash,powershell&perline=6&theme=dark" alt="Linux, Windows, Docker, Nginx, Cloudflare, Bash and PowerShell logos" /></p>
-      <p><code>Linux</code> <code>Windows Server</code> <code>ARM64</code> <code>x86-64</code> <code>Docker</code> <code>Nginx</code> <code>WireGuard</code> <code>Cloudflare</code> <code>DNS</code> <code>Pterodactyl</code> <code>Backups</code> <code>MFA</code> <code>Server hardening</code> <code>Network security</code> <code>Firewall rules</code> <code>Rate limiting</code> <code>Reverse engineering</code> <code>Static binary analysis (IDA)</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>AI & automation</h3>
-      <p align="center"><img src="https://skillicons.dev/icons?i=ai,py&perline=6&theme=dark" alt="Artificial intelligence and Python logos" /></p>
-      <p><code>LLM integration</code> <code>Context & prompt engineering</code> <code>AI agents</code> <code>Tool calling</code> <code>Speech transcription</code> <code>Speech synthesis</code> <code>Real-time audio & video</code> <code>NVIDIA-hosted inference</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Testing & delivery</h3>
-      <p align="center"><img src="https://skillicons.dev/icons?i=githubactions,git,py&perline=6&theme=dark" alt="GitHub Actions, Git and Python logos" /></p>
-      <p><code>Unit testing</code> <code>Integration testing</code> <code>End-to-end testing</code> <code>pytest</code> <code>Mocha</code> <code>Chai.js</code> <code>Playwright</code> <code>Git</code> <code>GitHub Actions</code> <code>CI/CD</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Languages & scripting</h3>
-      <p align="center"><img src="https://skillicons.dev/icons?i=c,cpp,rust,cs,py,js,ts,bash,powershell&perline=6&theme=dark" alt="C, C++, Rust, C sharp, Python, JavaScript, TypeScript, Bash and PowerShell logos" /></p>
-      <p><code>C</code> <code>C++</code> <code>Rust</code> <code>C#</code> <code>Python</code> <code>JavaScript</code> <code>TypeScript</code> <code>Bash</code> <code>Zsh</code> <code>PowerShell</code> <code>Windows CMD</code> <code>Claude Code</code></p>
-    </td>
-  </tr>
-</table>
+### 01 · Architecture & engineering
+
+<em>Designing the boundaries between interfaces, services, and data.</em>
+
+Frontend and backend architecture · Event-driven systems · Algorithms and data structures · Real-time applications · Performance optimization
+
+---
+
+### 02 · Frontend & desktop
+
+<em>Browser extensions, desktop applications, and responsive interfaces.</em>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=react,nextjs,redux,ts,js,html,css,tailwind,bootstrap,sass,tauri&perline=11&theme=dark" height="48" alt="React, Next.js, Redux, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap, Sass and Tauri logos" /></p>
+
+React · Next.js · Redux · TypeScript · JavaScript · HTML5 · CSS3 · Tailwind CSS · Bootstrap · Sass · Tauri · Chrome Manifest V3 · Firefox extension APIs
+
+---
+
+### 03 · Backend & APIs
+
+<em>Authenticated services and reliable communication between connected clients.</em>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,py,cs,dotnet&perline=7&theme=dark" height="48" alt="Node.js, Express, FastAPI, Flask, Python, C sharp and .NET logos" /></p>
+
+Node.js · Express · Fastify · Python · FastAPI · Flask · C# · .NET Web APIs · REST · JSON · WebSockets · Server-Sent Events
+
+---
+
+### 04 · Databases & analytics
+
+<em>Data modeling, query performance, and traceable business records.</em>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=postgres,sqlite,mongodb,redis&perline=4&theme=dark" height="48" alt="PostgreSQL, SQLite, MongoDB and Redis logos" /></p>
+
+SQL · Relational modeling · Indexing · Database optimization · Data analysis · PostgreSQL · Cloudflare D1 · SQLite · MariaDB · MongoDB · Redis
+
+---
+
+### 05 · Infrastructure & security
+
+<em>Deploying, operating, and hardening the systems applications depend on.</em>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=linux,windows,docker,nginx,cloudflare&perline=5&theme=dark" height="48" alt="Linux, Windows, Docker, Nginx and Cloudflare logos" /></p>
+
+Linux · Windows Server · ARM64 · x86-64 · Docker · Nginx · WireGuard · Cloudflare · DNS · Pterodactyl · Backups · MFA · Server hardening · Network security · Firewall rules · Rate limiting · Reverse engineering · Static binary analysis (IDA)
+
+---
+
+### 06 · AI & automation
+
+<em>Connecting models to tools and validating multi-step workflows.</em>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=ai&perline=1&theme=dark" height="48" alt="Artificial intelligence icon" /></p>
+
+LLM integration · Context and prompt engineering · AI agents · Tool calling · Speech transcription · Speech synthesis · Real-time audio and video · NVIDIA-hosted inference
+
+---
+
+### 07 · Testing & delivery
+
+<em>Verifying interfaces and services, automating releases, and investigating regressions.</em>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=git,githubactions&perline=2&theme=dark" height="48" alt="Git and GitHub Actions logos" /></p>
+
+Unit testing · Integration testing · End-to-end testing · pytest · Mocha · Chai.js · Playwright · Git · GitHub Actions · CI/CD
+
+---
+
+### 08 · Languages & scripting
+
+<em>Compiled languages for systems work, plus scripting for repeatable operations.</em>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=c,cpp,rust,cs,py,js,ts,bash,powershell&perline=9&theme=dark" height="48" alt="C, C++, Rust, C sharp, Python, JavaScript, TypeScript, Bash and PowerShell logos" /></p>
+
+C · C++ · Rust · C# · Python · JavaScript · TypeScript · Bash · Zsh · PowerShell · Windows CMD · Claude Code
 
 ## `telemetry` — GitHub analytics
 
