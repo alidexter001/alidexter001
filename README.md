@@ -58,15 +58,16 @@ I'm a developer interested in building useful software, security-focused tools, 
 ## `toolbox` — Engineering stack
 
 <p align="center">
-  <em>Full-stack engineering · Infrastructure · Application security · AI automation</em><br />
-  <sub>A compact 2 × 2 overview. Every skill stays visible — no hidden sections.</sub>
+  <em>Application engineering · Data systems · Infrastructure &amp; security · AI automation</em>
 </p>
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>01 · Application engineering</h3>
-      <p><img src="https://skillicons.dev/icons?i=react,nextjs,ts,nodejs,py,tauri&perline=6&theme=dark" height="38" alt="React, Next.js, TypeScript, Node.js, Python and Tauri" /></p>
+      <p align="center">
+        <img src="https://skillicons.dev/icons?i=react,nextjs,redux,ts,js,html,css,tailwind,bootstrap,sass,tauri,nodejs,express,fastapi,flask,py,dotnet,cs&amp;perline=9&amp;theme=dark" height="76" alt="Two rows of logos: React, Next.js, Redux, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap, Sass, Tauri, Node.js, Express, FastAPI, Flask, Python, .NET and C sharp" />
+      </p>
       <p><strong>Architecture &amp; engineering</strong><br />
         Frontend and backend architecture · Event-driven systems · Algorithms and data structures · Real-time applications · Performance optimization
       </p>
@@ -79,21 +80,25 @@ I'm a developer interested in building useful software, security-focused tools, 
     </td>
     <td width="50%" valign="top">
       <h3>02 · Data &amp; infrastructure</h3>
-      <p><img src="https://skillicons.dev/icons?i=postgres,sqlite,mongodb,redis,linux,windows,docker,nginx&perline=8&theme=dark" height="38" alt="PostgreSQL, SQLite, MongoDB, Redis, Linux, Windows, Docker and Nginx" /></p>
+      <p align="center">
+        <img src="https://skillicons.dev/icons?i=postgres,sqlite,mongodb,redis,windows,nginx&amp;perline=3&amp;theme=dark" height="76" alt="Two rows of logos: PostgreSQL, SQLite, MongoDB, Redis, Windows and Nginx" />
+      </p>
       <p><strong>Databases &amp; analytics</strong><br />
         SQL · Relational modeling · Indexing · Database optimization · Data analysis · PostgreSQL · Cloudflare D1 · SQLite · MariaDB · MongoDB · Redis
       </p>
-      <p><strong>Infrastructure &amp; security · Platform operations</strong><br />
-        Linux · Windows Server · ARM64 and x86-64 · Docker · Nginx · DNS · Pterodactyl · Backups
+      <p><strong>Infrastructure &amp; platform operations</strong><br />
+        Linux · Windows Server · ARM64 and x86-64 · Docker · Nginx · Cloudflare · DNS · Pterodactyl · Backups
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>03 · Security &amp; intelligent automation</h3>
-      <p><img src="https://skillicons.dev/icons?i=ai,cloudflare&perline=2&theme=dark" height="38" alt="AI and Cloudflare" /></p>
-      <p><strong>Infrastructure &amp; security · Security analysis</strong><br />
-        WireGuard · Cloudflare · MFA · Server hardening · Network security · Firewall rules and rate limiting · Reverse engineering · Static binary analysis (IDA)
+      <h3>03 · Security &amp; AI automation</h3>
+      <p align="center">
+        <img src="https://skillicons.dev/icons?i=ai,cloudflare,linux,docker&amp;perline=2&amp;theme=dark" height="76" alt="Two rows of logos: AI, Cloudflare, Linux and Docker" />
+      </p>
+      <p><strong>Infrastructure &amp; application security</strong><br />
+        WireGuard · MFA · Server hardening · Network security · Firewall rules and rate limiting · Reverse engineering · Static binary analysis (IDA)
       </p>
       <p><strong>AI &amp; automation</strong><br />
         LLM integration · Context and prompt engineering · AI agents · Tool calling · Speech transcription and synthesis · Real-time audio and video · NVIDIA-hosted inference
@@ -101,7 +106,9 @@ I'm a developer interested in building useful software, security-focused tools, 
     </td>
     <td width="50%" valign="top">
       <h3>04 · Languages &amp; quality</h3>
-      <p><img src="https://skillicons.dev/icons?i=c,cpp,rust,cs,py,js,ts,bash,git,githubactions&perline=10&theme=dark" height="38" alt="C, C++, Rust, C sharp, Python, JavaScript, TypeScript, Bash, Git and GitHub Actions" /></p>
+      <p align="center">
+        <img src="https://skillicons.dev/icons?i=c,cpp,rust,cs,py,js,ts,bash,powershell,git,githubactions&amp;perline=6&amp;theme=dark" height="76" alt="Two rows of logos: C, C++, Rust, C sharp, Python, JavaScript, TypeScript, Bash, PowerShell, Git and GitHub Actions" />
+      </p>
       <p><strong>Languages &amp; scripting</strong><br />
         C · C++ · Rust · C# · Python · JavaScript · TypeScript · Bash · Zsh · PowerShell · Windows CMD · Claude Code
       </p>
@@ -111,6 +118,7 @@ I'm a developer interested in building useful software, security-focused tools, 
     </td>
   </tr>
 </table>
+
 
 ## `telemetry` — GitHub analytics
 
