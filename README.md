@@ -120,11 +120,12 @@ I'm a developer interested in building useful software, security-focused tools, 
         <img src="https://cdn.simpleicons.org/pytest/0A9EDC" height="28" alt="pytest" />
         <img src="https://cdn.simpleicons.org/mocha/8D6748" height="28" alt="Mocha" />
         <img src="https://cdn.simpleicons.org/chai/A30701" height="28" alt="Chai.js" />
-        <img src="https://cdn.simpleicons.org/playwright/2EAD33" height="28" alt="Playwright" />
+        <img src="https://playwright.dev/img/playwright-logo.svg" height="28" alt="Playwright" />
+        <img src="https://devicons.io/devicons/icons/codex-icon.svg" height="28" alt="OpenAI Codex" />
         <img src="https://cdn.simpleicons.org/claudecode/D97757" height="28" alt="Claude Code" />
       </p>
       <p><strong>Languages &amp; scripting</strong><br />
-        C · C++ · Rust · C# · Python · JavaScript · TypeScript · Bash · Zsh · PowerShell · Windows CMD · Claude Code
+        C · C++ · Rust · C# · Python · JavaScript · TypeScript · Bash · Zsh · PowerShell · Windows CMD · Claude Code · Codex
       </p>
       <p><strong>Testing &amp; delivery</strong><br />
         Unit, integration and end-to-end tests · pytest · Mocha · Chai.js · Playwright · Git · GitHub Actions · CI/CD
